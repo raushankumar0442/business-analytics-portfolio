@@ -1,0 +1,132 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Raushan Kumar Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: scattered data sorts into a chart in the hero; one calm column below */
+:root{--bg:#07112b;--fg:#eef3ff;--muted:#a9b8dc;--card:rgba(255,255,255,.055);--line:rgba(140,175,255,.2);--accent:#5cc8ff;--hi:#ffc857;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+h1,h2,h3,.num{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.6rem,8vw,4.8rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.9rem;margin-bottom:20px}h3{font-size:1.25rem}
+p{margin:0;max-width:65ch}a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:500}nav a{text-decoration:none}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding-block:56px 32px}
+.hero>*{min-width:0}
+.role{color:var(--accent);font-weight:600;margin-bottom:10px}
+.lead{color:var(--muted);margin-top:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{border:2px solid var(--accent);padding:9px 18px;border-radius:6px;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.main{background:var(--accent);color:var(--bg)}
+.hero>*{animation:rise .8s ease both}.hero>:nth-child(2){animation-delay:.15s}
+@keyframes rise{from{transform:translateY(22px);opacity:.2}to{transform:none;opacity:1}}
+figure{margin:0}canvas{width:100%;height:300px;display:block}
+figcaption{text-align:center;color:var(--muted);font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-block:1px solid var(--line);padding-block:22px}
+.num{font-size:2.4rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.stats span{display:block;color:var(--muted);font-size:.9rem;line-height:1.4}
+section{padding-top:64px;scroll-margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card p,.card li{color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0}
+.tools li{border:1px solid var(--line);border-radius:99px;padding:1px 11px;font-size:.85rem}
+.project{margin-bottom:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-block:18px 12px}
+button{font:inherit;font-weight:500;cursor:pointer;background:none;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 14px}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.panel{animation:rise .4s ease}
+.panel ul{margin:0;padding-left:20px}
+.timeline{display:grid;gap:22px;border-left:2px solid var(--line);padding-left:22px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--hi)}
+.copy{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;overflow-wrap:anywhere}
+.js .reveal{transform:translateY(28px);transition:transform .7s ease}.js .reveal.in{transform:none}
+footer{margin-top:56px;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero{padding-top:36px}canvas{height:220px}}
+/* modern dark blue */
+body{background:radial-gradient(900px 600px at 85% -5%,#1b3a8f 0%,transparent 65%),radial-gradient(700px 600px at -10% 45%,#102c6b 0%,transparent 65%),var(--bg)}
+nav{width:fit-content;max-width:100%;margin:auto;justify-content:center;gap:4px;padding:6px;border:1px solid var(--line);border-radius:28px;background:var(--card);backdrop-filter:blur(12px)}
+nav a{color:var(--fg);font-size:.92rem;padding:4px 12px;border-radius:99px;transition:background .2s}nav a:hover{background:var(--line)}
+h1{background:linear-gradient(100deg,#fff 20%,#5cc8ff 60%,#8f9bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.role{width:fit-content;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:3px 14px;font-size:.9rem;margin-bottom:16px}
+.btn,button{border-radius:99px}
+.btn{border:1px solid var(--accent)}
+.btn.main{border-color:transparent;background:linear-gradient(100deg,#5cc8ff,#8f9bff);color:#07112b;box-shadow:0 8px 28px rgba(92,200,255,.3)}
+figure{border:1px solid var(--line);background:var(--card);border-radius:24px;padding:18px}
+.stats{border:0;padding:0}.stats div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card{border-radius:18px;backdrop-filter:blur(12px)}
+.card:hover{box-shadow:0 14px 40px rgba(46,120,255,.25)}
+canvas{height:200px}
+@media(max-width:700px){.stats{grid-template-columns:1fr}canvas{height:170px}nav{gap:0}nav a{padding:4px 6px;font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{transform:none}}
+</style>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+ <div><p class="role">Aspiring Business Analyst</p><h1>Raushan Kumar</h1>
+ <p class="lead">I turn business problems into data-driven insights using SQL, Python, Excel, Tableau and Power BI.</p>
+ <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div></div>
+ <figure><canvas id="viz" role="img" aria-label="Scattered data points organising into a bar chart"></canvas><figcaption>From raw data to a clear picture</figcaption><div class="btns" style="justify-content:center;margin-top:8px"><button id="replay" type="button">Replay</button></div></figure>
+</header>
+<div class="stats">
+ <div><b class="num" data-n="2">2</b><span>analytics projects</span></div>
+ <div><b class="num" data-n="12" data-s="%">12%</b><span>lower baseline forecast error in my retail sales project</span></div>
+ <div><b class="num" data-n="3">3</b><span>certificates listed, including one in progress</span></div>
+</div>
+<section id="about" class="reveal"><h2>About me</h2>
+<p>I am a detail-oriented business analytics learner with hands-on project experience in data cleaning, exploratory analysis, SQL querying and dashboarding. I like structured thinking, problem solving and giving recommendations people can act on. I am looking to start my career as a Business Analyst.</p></section>
+<section id="projects" class="reveal"><h2>Projects</h2>
+<article class="card project" data-p="0"><h3>E-commerce Customer Churn Analysis</h3><ul class="tools"><li>Python</li><li>Pandas</li><li>NumPy</li><li>SQL</li><li>Tableau</li></ul></article>
+<article class="card project" data-p="1"><h3>Retail Sales Performance Analysis</h3><ul class="tools"><li>Python</li><li>Pandas</li><li>SQL</li><li>Power BI</li></ul></article></section>
+<section id="skills" class="reveal"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Business and decisions</h3><p>Business problem framing, KPI tracking, data-driven decision-making, storytelling with data</p></div>
+<div class="card"><h3>Analysis</h3><p>Data cleaning, EDA, descriptive analytics, hypothesis testing, regression analysis</p></div>
+<div class="card"><h3>SQL, Python and databases</h3><p>SQL joins, aggregations and subqueries, Python with Pandas and NumPy, relational databases, basic data modeling</p></div>
+<div class="card"><h3>Excel and BI</h3><p>Pivot tables, VLOOKUP and XLOOKUP, conditional formatting, Excel charts, Tableau dashboards, Power BI reports</p></div>
+</div><p style="margin-top:18px"><b>Strengths:</b> problem solving, communication, time management, adaptability</p></section>
+<section id="education" class="reveal"><h2>Education and certificates</h2><div class="timeline">
+<div><h3>Business Analytics with Gen &amp; Agentic AI</h3><p>BITSoM, BITS School of Management, Bengaluru<br>March 2026 to December 2026</p></div>
+<div><h3>Bachelor of Computer Application</h3><p>Magadh University, Bodh Gaya<br>January 2023 to January 2026</p></div></div>
+<ul><li>Business Analytics with Gen &amp; Agentic AI (in progress)</li><li>TCS iON Career Edge - Young Professional</li><li>Data Visualisation: Empowering Business with Effective Insights</li></ul></section>
+<section id="contact" class="reveal"><h2>Let’s talk</h2><p>I am open to Business Analyst opportunities. I am based in Bihar, India.</p>
+<div class="copy"><span>raushanraj0442@gmail.com</span><button type="button" data-c="raushanraj0442@gmail.com">Copy email</button></div>
+<div class="copy"><span>7368910365</span><button type="button" data-c="7368910365">Copy phone</button></div>
+<div class="btns"><a class="btn main" href="https://www.linkedin.com/in/raushan-kumar-3a27b440b" target="_blank" rel="noopener">LinkedIn profile</a></div></section>
+<footer>Raushan Kumar, 2026</footer>
+</div>
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const P=[
+{Problem:['Understand why customers leave, find who is at risk and support retention.'],Approach:['Cleaned and preprocessed customer behaviour data with Pandas and NumPy.','Ran EDA to find behaviour patterns and key churn factors.','Used SQL to study churn trends across customer segments.'],Delivered:['A churn prediction model to identify at-risk customers.','An interactive Tableau dashboard showing churn patterns, with insights for improving retention.']},
+{Problem:['See which regions and categories perform best, track KPIs and plan inventory.'],Approach:['Collected and cleaned transactional sales data with Pandas.','Analysed regional and category performance with SQL and pivot tables.','Applied time-series forecasting to estimate next-quarter demand.'],Delivered:['An interactive Power BI dashboard for KPIs and monthly trends.','12% lower baseline forecast error.','Data-backed recommendations for inventory planning.']}];
+document.querySelectorAll('.project').forEach(el=>{
+ const d=P[el.dataset.p],bar=document.createElement('div'),out=document.createElement('div');bar.className='tabs';
+ const show=k=>{out.innerHTML='<ul>'+d[k].map(x=>'<li>'+x+'</li>').join('')+'</ul>';out.className='';void out.offsetWidth;out.className='panel';[...bar.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===k))};
+ Object.keys(d).forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>show(k);bar.append(b)});
+ el.append(bar,out);show('Problem')});
+document.querySelectorAll('[data-c]').forEach(b=>{const label=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch(e){getSelection().selectAllChildren(b.previousElementSibling);b.textContent='Selected, now copy'}setTimeout(()=>b.textContent=label,2000)}});
+if(!still&&'IntersectionObserver'in window){document.documentElement.classList.add('js');
+ const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.05});
+ document.querySelectorAll('.reveal').forEach(e=>o.observe(e));
+ document.querySelectorAll('.num').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'';let t0;const f=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*p)+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+const c=document.getElementById('viz'),x=c.getContext('2d'),H=[3,5,4,7,6,9],pts=[];
+H.forEach((h,i)=>{for(let r=0;r<h*4;r++)pts.push({i,col:r%4,row:r/4|0,rx:Math.random(),ry:Math.random()})});
+let start=null,raf;
+function draw(t){start??=t;const w=c.clientWidth,h=c.clientHeight,k=devicePixelRatio||1;
+ if(c.width!==Math.round(w*k)){c.width=Math.round(w*k);c.height=Math.round(h*k)}
+ x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,w,h);
+ let p=still?1:Math.max(0,Math.min((t-start-700)/2200,1));p=p*p*(3-2*p);
+ const cs=getComputedStyle(document.documentElement),a=cs.getPropertyValue('--accent'),hi=cs.getPropertyValue('--hi'),gw=w/6,step=Math.min(gw/5,(h-24)/9.5);
+ for(const q of pts){const tx=q.i*gw+gw/2+(q.col-1.5)*step,ty=h-12-q.row*step,sx=10+q.rx*(w-20),sy=10+q.ry*(h-20);
+  x.fillStyle=q.i===5?hi:a;x.beginPath();x.arc(sx+(tx-sx)*p,sy+(ty-sy)*p,Math.max(2,step*.32),0,7);x.fill()}
+ raf=requestAnimationFrame(draw)}
+raf=requestAnimationFrame(draw);
+document.getElementById('replay').onclick=()=>{start=null};
+</script>
+
+</body></html>
